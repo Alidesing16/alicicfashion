@@ -435,3 +435,84 @@
         font-size: 29px;
     }
 }
+
+/* COLORES Y TALLAS DE PRODUCTOS */
+
+.product-options {
+    margin: 18px 0;
+}
+
+.product-options strong {
+    display: block;
+    margin-bottom: 12px;
+    color: #222;
+    font-size: 13px;
+}
+
+.color-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.color-dot {
+    width: 27px;
+    height: 27px;
+    padding: 0;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    background: var(--swatch);
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.color-dot:hover {
+    transform: scale(1.12);
+}
+
+.color-dot.selected {
+    outline: 2px solid #bd8294;
+    outline-offset: 3px;
+    border-color: #171717;
+}
+
+.color-dot[data-color="Blanco"] {
+    border-color: #bbb;
+}
+
+.selected-color {
+    margin-top: 12px;
+    color: #777;
+    font-size: 12px;
+}
+
+.size-options {
+    display: flex;
+    gap: 10px;
+}
+
+.size-button {
+    min-width: 55px;
+    padding: 9px 15px;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all .2s ease;
+}
+
+.size-button:hover,
+.size-button.selected {
+    border-color: #171717;
+    background: #171717;
+    color: #fff;
+}
+
+.whatsapp-product {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+}
