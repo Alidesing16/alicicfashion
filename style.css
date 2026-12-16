@@ -1,0 +1,446 @@
+
+/* =========================================
+   ALI CIC FASHION
+   ESTILOS GLOBALES DE LA WEB
+========================================= */
+
+/* 1. VARIABLES DE MARCA */
+
+:root {
+    --negro: #171717;
+    --blanco: #ffffff;
+    --rosado: #e8a5b5;
+    --rosado-claro: #fdf1f4;
+    --lila: #c9b6df;
+    --gris: #777777;
+    --gris-claro: #f6f6f6;
+    --borde: #eeeeee;
+
+    --fuente-titulos: 'Playfair Display', serif;
+    --fuente-textos: 'DM Sans', sans-serif;
+
+    --ancho-contenido: 1250px;
+    --radio: 8px;
+    --transicion: all 0.3s ease;
+}
+
+/* 2. CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-textos);
+    background: var(--blanco);
+    color: var(--negro);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* 3. CONTENEDOR GLOBAL */
+
+.container {
+    width: 90%;
+    max-width: var(--ancho-contenido);
+    margin: 0 auto;
+}
+
+/* 4. BARRA SUPERIOR */
+
+.top-bar {
+    width: 100%;
+    background: var(--negro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* 5. ENCABEZADO Y MENÚ */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    font-family: var(--fuente-titulos);
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--rosado);
+    display: block;
+    font-family: var(--fuente-textos);
+    font-size: 10px;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-menu a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transicion);
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--rosado);
+}
+
+/* 6. BOTONES GENERALES */
+
+.header-button,
+.btn-primary,
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 25px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: var(--radio);
+    transition: var(--transicion);
+    cursor: pointer;
+}
+
+.header-button,
+.btn-primary {
+    background: var(--negro);
+    color: var(--blanco);
+    border: 1px solid var(--negro);
+}
+
+.header-button:hover,
+.btn-primary:hover {
+    background: var(--rosado);
+    border-color: var(--rosado);
+    color: var(--negro);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--negro);
+    border: 1px solid var(--negro);
+}
+
+.btn-secondary:hover {
+    background: var(--negro);
+    color: var(--blanco);
+}
+
+/* 7. TÍTULOS GLOBALES */
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--fuente-titulos);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(38px, 5vw, 65px);
+}
+
+h2 {
+    font-size: clamp(29px, 4vw, 42px);
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    color: var(--gris);
+}
+
+/* 8. SECCIONES GENERALES */
+
+section {
+    width: 100%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    display: block;
+    color: var(--rosado);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+/* 9. PORTADA PRINCIPAL */
+
+.hero {
+    min-height: 550px;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-subtitle {
+    color: var(--rosado);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 480px;
+    margin: 22px 0 30px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-image {
+    min-height: 400px;
+    background:
+        linear-gradient(rgba(0,0,0,.08), rgba(0,0,0,.2)),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85")
+        center 35% / cover;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 30px;
+}
+
+.hero-image-text {
+    color: var(--blanco);
+    font-family: var(--fuente-titulos);
+    font-size: 25px;
+    text-align: center;
+}
+
+.hero-image-text span {
+    display: block;
+    font-family: var(--fuente-textos);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+/* 10. BENEFICIOS */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: var(--rosado-claro);
+    padding: 30px 5%;
+    text-align: center;
+    gap: 20px;
+}
+
+.benefit strong {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.benefit span {
+    display: block;
+    color: var(--gris);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* 11. TARJETAS GENERALES */
+
+.card {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    overflow: hidden;
+    transition: var(--transicion);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* 12. SECCIONES TEMPORALES */
+
+.placeholder-section {
+    padding: 75px 5%;
+    text-align: center;
+    background: var(--gris-claro);
+}
+
+.placeholder-section p {
+    margin-top: 12px;
+}
+
+/* 13. PIE DE PÁGINA */
+
+.footer {
+    background: var(--negro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+.footer h2 {
+    color: var(--blanco);
+    font-size: 30px;
+}
+
+.footer p {
+    color: #cccccc;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.footer span {
+    display: block;
+    border-top: 1px solid #444;
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #aaaaaa;
+    font-size: 11px;
+}
+
+/* 14. RESPONSIVE - TABLET */
+
+@media (max-width: 950px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+}
+
+/* 15. RESPONSIVE - CELULARES */
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        font-size: 10px;
+    }
+
+    .header {
+        padding: 18px 5%;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-menu {
+        gap: 12px 18px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .header-button {
+        padding: 10px 17px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin: 20px auto 25px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        min-height: 350px;
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 20px;
+    }
+
+    .placeholder-section {
+        padding: 55px 6%;
+    }
+
+}
