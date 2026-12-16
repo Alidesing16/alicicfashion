@@ -445,62 +445,6 @@ section {
 
 }
 
-/* UBICACIÓN DE LA TIENDA */
-
-.store-location {
-    display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 40px;
-    align-items: center;
-    padding: 75px 7%;
-    background: var(--rosado-claro);
-}
-
-.store-info span {
-    color: var(--rosado);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 3px;
-}
-
-.store-info h2 {
-    margin: 15px 0;
-}
-
-.store-info p {
-    margin-bottom: 20px;
-    max-width: 400px;
-}
-
-.store-info strong {
-    font-size: 14px;
-}
-
-.store-map {
-    width: 100%;
-    height: 350px;
-    background: #eeeeee;
-    border-radius: var(--radio);
-    overflow: hidden;
-}
-
-.store-map iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
-}
-
-@media (max-width: 650px) {
-    .store-location {
-        grid-template-columns: 1fr;
-        padding: 50px 6%;
-        gap: 25px;
-    }
-
-    .store-map {
-        height: 300px;
-    }
-}
 
 /* BARRA SUPERIOR */
 .top-bar {
@@ -513,3 +457,188 @@ section {
     font-weight: 600;
     letter-spacing: 2px;
 }
+
+
+/* =========================================
+   FOOTER PROFESIONAL - ALI CIC FASHION
+========================================= */
+
+.footer {
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 65px 6% 0;
+}
+
+.footer-container {
+    max-width: var(--ancho-contenido);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 55px;
+    align-items: start;
+    padding-bottom: 50px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-column h3 {
+    font-family: var(--fuente-textos);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+    color: var(--rosado);
+}
+
+.footer-menu a,
+.footer-social-links a {
+    color: #cccccc;
+    font-size: 13px;
+    margin-bottom: 13px;
+    transition: var(--transicion);
+}
+
+.footer-menu a:hover,
+.footer-social-links a:hover {
+    color: var(--rosado);
+    padding-left: 5px;
+}
+
+/* COLUMNA CENTRAL: MARCA */
+
+.footer-brand {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.footer-logo {
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.footer-brand h2 {
+    color: var(--blanco);
+    font-size: 27px;
+    letter-spacing: 1px;
+}
+
+.footer-brand p {
+    color: #cccccc;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.footer-country {
+    color: var(--rosado);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-top: 22px;
+}
+
+/* COLUMNA 3: REDES */
+
+.footer-social-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-map-title {
+    margin-top: 20px;
+    margin-bottom: 12px !important;
+}
+
+/* MAPA */
+
+.footer-map {
+    width: 100%;
+    height: 155px;
+    overflow: hidden;
+    border-radius: var(--radio);
+    border: 1px solid #444444;
+}
+
+.footer-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.footer-address {
+    color: #cccccc;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* FRANJA INFERIOR */
+
+.footer-bottom {
+    max-width: var(--ancho-contenido);
+    margin: 0 auto;
+    padding: 22px 10px;
+    border-top: 1px solid #444444;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #aaaaaa;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .footer {
+        padding: 50px 7% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .footer-column {
+        align-items: center;
+    }
+
+    .footer-menu a:hover,
+    .footer-social-links a:hover {
+        padding-left: 0;
+    }
+
+    .footer-map {
+        max-width: 350px;
+        height: 190px;
+    }
+
+}
+
+
