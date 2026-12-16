@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo | ALI CIC FASHION</title>
+    <meta name="description" content="Descubre el catálogo de ALI CIC FASHION. Moda femenina al detal y al por mayor, con envíos a toda Colombia.">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalogo.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        🇨🇴 HECHO EN COLOMBIA | ALI CIC FASHION
+    </div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            ALI CIC <span>FASHION</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html" class="active">Catálogo</a>
+            <a href="emprendedor.html">Ali Cic Emprende</a>
+            <a href="index.html#contacto">Contacto</a>
+        </nav>
+
+        <a href="#productos" class="header-button">Ver prendas</a>
+    </header>
+
+    <main>
+
+        <!-- PORTADA DEL CATÁLOGO -->
+        <section class="catalog-hero">
+            <div class="catalog-hero-content">
+                <span class="catalog-eyebrow">ALI CIC FASHION</span>
+
+                <h1>Encuentra tu próximo estilo</h1>
+
+                <p>
+                    Prendas femeninas para cada ocasión.
+                    Descubre nuestras referencias y lleva tu estilo
+                    a otro nivel.
+                </p>
+
+                <a href="#categorias" class="catalog-main-button">
+                    Explorar catálogo
+                </a>
+            </div>
+
+            <div class="catalog-hero-image">
+                <img src="catalogo-portada.jpg"
+                     alt="Colección de moda femenina Ali Cic Fashion">
+            </div>
+        </section>
+
+        <!-- CATEGORÍAS -->
+        <section class="catalog-categories section-padding" id="categorias">
+            <div class="catalog-section-heading">
+                <span>DESCUBRE NUESTRAS PRENDAS</span>
+                <h2>Compra por categoría</h2>
+                <p>Encuentra fácilmente lo que estás buscando.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="#productos" class="category-card" data-category="blusas">
+                    <img src="categoria-blusas.jpg" alt="Blusas">
+                    <span>Blusas</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="corsets">
+                    <img src="categoria-corsets.jpg" alt="Corsets">
+                    <span>Corsets</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="vestidos">
+                    <img src="categoria-vestidos.jpg" alt="Vestidos">
+                    <span>Vestidos</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="conjuntos">
+                    <img src="categoria-conjuntos.jpg" alt="Conjuntos">
+                    <span>Conjuntos</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="pantalones">
+                    <img src="categoria-pantalones.jpg" alt="Pantalones">
+                    <span>Pantalones</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="faldas">
+                    <img src="categoria-faldas.jpg" alt="Faldas">
+                    <span>Faldas</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="shorts">
+                    <img src="categoria-shorts.jpg" alt="Shorts">
+                    <span>Shorts</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="pijamas">
+                    <img src="categoria-pijamas.jpg" alt="Pijamas">
+                    <span>Pijamas</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="lenceria">
+                    <img src="categoria-lenceria.jpg" alt="Lencería">
+                    <span>Lencería</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- PRODUCTOS -->
+        <section class="catalog-products section-padding" id="productos">
+
+            <div class="catalog-section-heading">
+                <span>MODA PARA TI</span>
+                <h2>Nuestras referencias</h2>
+                <p>Conoce algunas de nuestras prendas disponibles.</p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="category-filters">
+                    <button class="filter-button active" data-filter="todos">Todos</button>
+                    <button class="filter-button" data-filter="blusas">Blusas</button>
+                    <button class="filter-button" data-filter="corsets">Corsets</button>
+                    <button class="filter-button" data-filter="vestidos">Vestidos</button>
+                    <button class="filter-button" data-filter="conjuntos">Conjuntos</button>
+                    <button class="filter-button" data-filter="pantalones">Pantalones</button>
+                    <button class="filter-button" data-filter="faldas">Faldas</button>
+                    <button class="filter-button" data-filter="shorts">Shorts</button>
+                    <button class="filter-button" data-filter="pijamas">Pijamas</button>
+                    <button class="filter-button" data-filter="lenceria">Lencería</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-category="blusas">
+                    <div class="product-image">
+                        <img src="producto-01.jpg" alt="Blusa Ali Cic Fashion">
+                        <span class="product-tag">Blusas</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-reference">REF: BL-001</span>
+                        <h3>Blusa</h3>
+                        <p>Consulta colores y tallas disponibles.</p>
+                        <div class="product-prices">
+                            <span>Detal: consultar</span>
+                            <span>Mayor: consultar</span>
+                        </div>
+                        <a href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20la%20referencia%20BL-001%20de%20Ali%20Cic%20Fashion"
+                           class="product-button" target="_blank" rel="noopener">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="corsets">
+                    <div class="product-image">
+                        <img src="producto-02.jpg" alt="Corset Ali Cic Fashion">
+                        <span class="product-tag">Corsets</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-reference">REF: CO-001</span>
+                        <h3>Corset</h3>
+                        <p>Consulta colores y tallas disponibles.</p>
+                        <div class="product-prices">
+                            <span>Detal: consultar</span>
+                            <span>Mayor: consultar</span>
+                        </div>
+                        <a href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20la%20referencia%20CO-001%20de%20Ali%20Cic%20Fashion"
+                           class="product-button" target="_blank" rel="noopener">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="vestidos">
+                    <div class="product-image">
+                        <img src="producto-03.jpg" alt="Vestido Ali Cic Fashion">
+                        <span class="product-tag">Vestidos</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-reference">REF: VE-001</span>
+                        <h3>Vestido</h3>
+                        <p>Consulta colores y tallas disponibles.</p>
+                        <div class="product-prices">
+                            <span>Detal: consultar</span>
+                            <span>Mayor: consultar</span>
+                        </div>
+                        <a href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20la%20referencia%20VE-001%20de%20Ali%20Cic%20Fashion"
+                           class="product-button" target="_blank" rel="noopener">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="conjuntos">
+                    <div class="product-image">
+                        <img src="producto-04.jpg" alt="Conjunto Ali Cic Fashion">
+                        <span class="product-tag">Conjuntos</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-reference">REF: CJ-001</span>
+                        <h3>Conjunto</h3>
+                        <p>Consulta colores y tallas disponibles.</p>
+                        <div class="product-prices">
+                            <span>Detal: consultar</span>
+                            <span>Mayor: consultar</span>
+                        </div>
+                        <a href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20la%20referencia%20CJ-001%20de%20Ali%20Cic%20Fashion"
+                           class="product-button" target="_blank" rel="noopener">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="pantalones">
+                    <div class="product-image">
+                        <img src="producto-05.jpg" alt="Pantalón Ali Cic Fashion">
+                        <span class="product-tag">Pantalones</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-reference">REF: PA-001</span>
+                        <h3>Pantalón</h3>
+                        <p>Consulta colores y tallas disponibles.</p>
+                        <div class="product-prices">
+                            <span>Detal: consultar</span>
+                            <span>Mayor: consultar</span>
+                        </div>
+                        <a href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20la%20referencia%20PA-001%20de%20Ali%20Cic%20Fashion"
+                           class="product-button" target="_blank" rel="noopener">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="faldas">
+                    <div class="product-image">
+                        <img src="producto-06.jpg" alt="Falda Ali Cic Fashion">
+                        <span class="product-tag">Faldas</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-reference">REF: FA-001</span>
+                        <h3>Falda</h3>
+                        <p>Consulta colores y tallas disponibles.</p>
+                        <div class="product-prices">
+                            <span>Detal: consultar</span>
+                            <span>Mayor: consultar</span>
+                        </div>
+                        <a href="https://wa.me/?text=Hola%2C%20quiero%20consultar%20la%20referencia%20FA-001%20de%20Ali%20Cic%20Fashion"
+                           class="product-button" target="_blank" rel="noopener">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="catalog-note">
+                Las referencias, fotografías, precios y disponibilidad se actualizarán
+                con la información vigente de ALI CIC FASHION.
+            </p>
+        </section>
+
+        <!-- MAYOR Y DETAL -->
+        <section class="catalog-wholesale">
+            <div class="wholesale-content">
+                <span>ALI CIC FASHION</span>
+                <h2>Tu estilo, tu negocio, tu oportunidad.</h2>
+                <p>
+                    Compra al detal o aprovecha nuestros precios mayoristas.
+                    La compra mayorista comienza desde 6 prendas surtidas.
+                </p>
+                <a href="emprendedor.html" class="catalog-main-button">
+                    Conoce Ali Cic Emprende
+                </a>
+            </div>
+        </section>
+
+        <!-- CATÁLOGO PDF -->
+        <section class="catalog-pdf section-padding">
+            <div>
+                <span>¿QUIERES VER MÁS?</span>
+                <h2>Descarga nuestro catálogo</h2>
+                <p>
+                    Consulta más referencias y descubre las opciones
+                    que tenemos para ti.
+                </p>
+            </div>
+
+            <a href="catalogo.pdf" class="pdf-button" target="_blank">
+                Ver catálogo PDF
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer class="footer" id="contacto">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>Explora</h3>
+                <ul class="footer-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="emprendedor.html">Ali Cic Emprende</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-brand">
+                <img src="logo.png" alt="Logo Ali Cic Fashion">
+                <h2>ALI CIC FASHION</h2>
+                <p>Moda femenina con estilo y propósito.</p>
+                <span>HECHO EN COLOMBIA</span>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Síguenos</h3>
+
+                <div class="footer-social-links">
+                    <a href="https://www.instagram.com/alicicfashion/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.tiktok.com/@alicicfashion" target="_blank" rel="noopener">TikTok</a>
+                </div>
+
+                <div class="footer-map">
+                    <iframe
+                        src="https://www.google.com/maps?q=Cucuta%2C%20Norte%20de%20Santander%2C%20Colombia&output=embed"
+                        title="Ubicación de ALI CIC FASHION en Cúcuta"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ALI CIC FASHION. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="catalogo.js"></script>
+    <a href="emprendedor.html" class="btn-emprende-flotante">
+  💼 Emprende desde $100.000
+</a>
+
+  <a href="https://g.page/r/CZ2FSjwngT1ZEAE/review" 
+   target="_blank" 
+   class="google-review-float">
+   ⭐ Déjanos tu opinión
+</a>
+
+</body>
+</html>
+
+
+
