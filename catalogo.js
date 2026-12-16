@@ -90,3 +90,22 @@ document.querySelectorAll(".product-card").forEach((product) => {
         );
     });
 });
+colorButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+
+        if (button.disabled || button.classList.contains("agotado")) {
+            return;
+        }
+
+        colorButtons.forEach((item) =>
+            item.classList.remove("selected")
+        );
+
+        button.classList.add("selected");
+
+        selectedColor = button.dataset.color;
+
+        colorLabel.textContent =
+            "Color seleccionado: " + selectedColor;
+    });
+});
